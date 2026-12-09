@@ -4,7 +4,7 @@
 > 官方定位：将 Chrome DevTools 的浏览器调试、自动化和性能分析能力通过
 > MCP 暴露给 AI Agent。
 
-## 1. 项目是什么
+## 1. Chrome DevTools MCP 是什么
 
 Chrome DevTools MCP 是 Google Chrome DevTools 团队提供的 MCP
 Server。它让 Codex、Claude Code、Gemini CLI 等 AI Agent 能够连接 Chrome
@@ -104,33 +104,20 @@ source map 的情况下，也更容易追溯到源代码位置。
 官方 Tool Reference
 按类别组织工具。具体工具数量和名称可能随版本变化，以下列出主要工具。
 
-  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  类别                    代表工具                                                                                                                  用途
-  ----------------------- ------------------------------------------------------------------------------------------------------------------------- -----------------------
-  Input                   `click`、`fill`、`fill_form`、`hover`、`press_key`、`type_text`、`upload_file`                                            页面交互和表单操作
-
-  Navigation              `navigate_page`、`new_page`、`list_pages`、`select_page`、`close_page`、`wait_for`                                        页面导航和页面管理
-
-  Emulation               `emulate`、`resize_page`                                                                                                  设备、视口和环境模拟
-
-  Performance             `performance_start_trace`、`performance_stop_trace`、`performance_analyze_insight`                                        性能录制和分析
-
-  Network                 `list_network_requests`、`get_network_request`                                                                            查看网络请求
-
-  Debugging               `take_snapshot`、`take_screenshot`、`list_console_messages`、`get_console_message`、`evaluate_script`、`get_css_styles`   页面调试和运行时检查
-
-  Network Mocks           `mock_network`、`remove_network_mock`                                                                                     模拟网络请求
-
-  Memory                  `take_heapsnapshot`、`compare_heapsnapshots`、`get_heapsnapshot_retaining_paths` 等                                       堆快照和内存问题分析
-
-  Extensions              `install_extension`、`list_extensions`、`reload_extension`                                                                Chrome 扩展管理
-
-  WebMCP                  `list_webmcp_tools`、`execute_webmcp_tool`                                                                                发现和调用网页工具
-
-  PWA                     `install_pwa`、`launch_pwa`、`uninstall_pwa`                                                                              PWA 生命周期操作
-
-  WebAuthn                `configure_webauthn`                                                                                                      WebAuthn 测试配置
-  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| 类别 | 代表工具 | 用途 |
+|---|---|---|
+| Input | `click`、`fill`、`fill_form`、`hover`、`press_key`、`type_text`、`upload_file` | 页面交互和表单操作 |
+| Navigation | `navigate_page`、`new_page`、`list_pages`、`select_page`、`close_page`、`wait_for` | 页面导航和页面管理 |
+| Emulation | `emulate`、`resize_page` | 设备、视口和环境模拟 |
+| Performance | `performance_start_trace`、`performance_stop_trace`、`performance_analyze_insight` | 性能录制和分析 |
+| Network | `list_network_requests`、`get_network_request` | 查看网络请求 |
+| Debugging | `take_snapshot`、`take_screenshot`、`list_console_messages`、`get_console_message`、`evaluate_script`、`get_css_styles` | 页面调试和运行时检查 |
+| Network Mocks | `mock_network`、`remove_network_mock` | 模拟网络请求 |
+| Memory | `take_heapsnapshot`、`compare_heapsnapshots`、`get_heapsnapshot_retaining_paths` 等 | 堆快照和内存问题分析 |
+| Extensions | `install_extension`、`list_extensions`、`reload_extension` | Chrome 扩展管理 |
+| WebMCP | `list_webmcp_tools`、`execute_webmcp_tool` | 发现和调用网页工具 |
+| PWA | `install_pwa`、`launch_pwa`、`uninstall_pwa` | PWA 生命周期操作 |
+| WebAuthn | `configure_webauthn` | WebAuthn 测试配置 |
 
 完整工具清单及参数以官方文档为准：\
 <https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/tool-reference.md>
@@ -280,23 +267,23 @@ codex plugin add chrome-devtools-mcp@chrome-devtools-plugins
 
 以下为常见配置项，具体默认值、兼容条件和参数格式请以当前版本官方文档为准。
 
-  参数                      作用
-  ------------------------- -----------------------------------------
-  `--headless`              使用无头浏览器
-  `--isolated`              使用临时隔离的用户数据目录
-  `--userDataDir`           指定 Chrome 用户数据目录
-  `--channel`               选择 Chrome Stable、Beta、Dev 或 Canary
-  `--browserUrl`            连接指定 Chrome 调试地址
-  `--wsEndpoint`            连接指定 WebSocket 调试端点
-  `--proxyServer`           设置浏览器代理
-  `--chromeArg`             向 Chrome 传递启动参数
-  `--viewport`              设置视口尺寸
-  `--acceptInsecureCerts`   接受不受信任的证书
-  `--blockedUrlPattern`     阻止匹配的 URL
-  `--allowedUrlPattern`     允许匹配的 URL
-  `--no-usage-statistics`   关闭使用统计
-  `--no-performance-crux`   关闭性能分析中的 CrUX 数据查询
-  `--slim`                  使用精简工具集
+| 参数 | 作用 |
+|---|---|
+| `--headless` | 使用无头浏览器 |
+| `--isolated` | 使用临时隔离的用户数据目录 |
+| `--userDataDir` | 指定 Chrome 用户数据目录 |
+| `--channel` | 选择 Chrome Stable、Beta、Dev 或 Canary |
+| `--browserUrl` | 连接指定 Chrome 调试地址 |
+| `--wsEndpoint` | 连接指定 WebSocket 调试端点 |
+| `--proxyServer` | 设置浏览器代理 |
+| `--chromeArg` | 向 Chrome 传递启动参数 |
+| `--viewport` | 设置视口尺寸 |
+| `--acceptInsecureCerts` | 接受不受信任的证书 |
+| `--blockedUrlPattern` | 阻止匹配的 URL |
+| `--allowedUrlPattern` | 允许匹配的 URL |
+| `--no-usage-statistics` | 关闭使用统计 |
+| `--no-performance-crux` | 关闭性能分析中的 CrUX 数据查询 |
+| `--slim` | 使用精简工具集 |
 
 部分工具类别可以单独启用或关闭，例如：
 
@@ -323,16 +310,16 @@ codex plugin add chrome-devtools-mcp@chrome-devtools-plugins
 
 官方仓库包含的 Skills 方向包括：
 
-  Skill                     主要用途
-  ------------------------- ----------------------------------
-  `chrome-devtools`         使用 MCP 工具调试和自动化网页
-  `chrome-devtools-cli`     使用 CLI 和 Shell 脚本操作浏览器
-  `a11y-debugging`          辅助排查无障碍问题
-  `cookie-debugging`        排查 Cookie 相关问题
-  `debug-optimize-lcp`      排查和优化 LCP
-  `inspect-in-devtools`     使用 DevTools 检查页面
-  `memory-leak-debugging`   排查内存泄漏
-  `troubleshooting`         常见问题诊断
+| Skill | 主要用途 |
+|---|---|
+| `chrome-devtools` | 使用 MCP 工具调试和自动化网页 |
+| `chrome-devtools-cli` | 使用 CLI 和 Shell 脚本操作浏览器 |
+| `a11y-debugging` | 辅助排查无障碍问题 |
+| `cookie-debugging` | 排查 Cookie 相关问题 |
+| `debug-optimize-lcp` | 排查和优化 LCP |
+| `inspect-in-devtools` | 使用 DevTools 检查页面 |
+| `memory-leak-debugging` | 排查内存泄漏 |
+| `troubleshooting` | 常见问题诊断 |
 
 MCP 与 Skill 的分工：
 
