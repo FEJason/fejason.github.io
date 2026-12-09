@@ -29,6 +29,10 @@ export default defineConfig({
           { text: 'Security', link: '/security/web-security' },
           { text: 'Flutter', link: '/flutter/01-flutter' },
           { text: 'Invest', link: '/invest/permanent-combination' },
+          { text: 'AI', link: '/AI/Agent' },
+          { text: 'JavaScript', link: '/javascript/EventLoop' },
+          { text: 'TypeScript', link: '/typeScript/typeScript' },
+          { text: 'Web3', link: '/web3/wallet' }
         ]
       }
       // {
@@ -81,13 +85,27 @@ export default defineConfig({
             { text: '组合式函数', link: '/vue3/composables' },
             { text: '自定义指令', link: '/vue3/custom-directives' }
           ]
+        },
+        { text: '前端编码与组件开发规范', link: '/vue3/开发规范' },
+        { text: 'VueUse 可复用的响应式逻辑标准库', link: '/vue3/vueuse' },
+        { text: '本地图片使用指南', link: '/vue3/images' },
+        {
+          text: '响应式系统核心源码解析',
+          link: '/vue3/Vue3 响应式系统源码解析'
         }
       ],
       '/react': [
+        { text: '在 Vite 中使用 React', link: '/react/react-ts-vite' },
         { text: 'React 中类组件和函数式组件', link: '/react/react-component' },
         { text: 'React 组件通信', link: '/react/component-communication' },
+        { text: 'React 组件传值', link: '/react/react 组件传值方式' },
         { text: 'React 引入 CSS 的方式', link: '/react/css-module' },
-        { text: 'setState 执行机制', link: '/react/react-setState' }
+        { text: 'setState 执行机制', link: '/react/react-setState' },
+        { text: 'React 生命周期钩子', link: '/react/lifecycle-hooks' },
+        { text: 'React Hook', link: '/react/react hook 用法' },
+        { text: 'React 核心规则详解', link: '/react/react 规则' },
+        { text: 'React Router', link: '/react/react-router' },
+        { text: 'React 路由封装', link: '/react/react 路由封装范式' },
       ],
       '/htmlcss/': [
         { text: 'Flex', link: '/htmlcss/flex' },
@@ -105,7 +123,8 @@ export default defineConfig({
         {
           text: '根据产品校验过的 excel , 更新项目国际化',
           link: '/nodejs/update-locales'
-        }
+        },
+        { text: 'Node.js 开发后端服务', link: '/nodejs/mock-api' }
       ],
       '/security/': [
         { text: 'Web 常见安全问题', link: '/security/web-security' },
@@ -130,6 +149,42 @@ export default defineConfig({
         {
           text: '001-Gex-GetxController',
           link: '/flutter/001-Gex-GetxController'
+        },
+        { text: 'Dart 基础', link: '/flutter/dart' },
+        { text: '函数', link: '/flutter/funcitons' },
+        { text: '核心 Widget', link: '/flutter/widgets' },
+        { text: '创建项目', link: '/flutter/create' },
+        {
+          text: 'JavaScript 开发者的 Flutter 学习路径',
+          link: '/flutter/study'
+        }
+      ],
+      '/AI/': [
+        { text: 'Agent 四层架构模型', link: '/AI/Agent' },
+        { text: 'Chrome DevTools MCP', link: '/AI/chrome-devtools-mcp-guide' },
+        { text: 'ClaudeCode', link: '/AI/ClaudeCode' },
+        { text: 'MCP 使用分享', link: '/AI/MCP' },
+        { text: 'OpenCode', link: '/AI/opencode' },
+        { text: 'Skills 使用分享', link: '/AI/Skills' },
+        { text: 'Superpowers', link: '/AI/Superpowers' },
+        { text: '解剖一个 Skill', link: '/AI/解剖一个Skill' }
+      ],
+      '/javascript/': [
+        { text: '再探事件循环', link: '/javascript/EventLoop' },
+        { text: '你真的了解 Promise 吗？', link: '/javascript/Promise' },
+        { text: '前端内存泄漏', link: '/javascript/内存泄漏' }
+      ],
+      '/typeScript/': [
+        { text: 'TypeScript 类型定义', link: '/typeScript/typeScript' },
+        {
+          text: 'TypeScript 常用类型定义与语法指南',
+          link: '/typeScript/ts'
+        }
+      ],
+      '/web3/': [
+        {
+          text: 'Web3 学习建议路线（Web 前端视角）',
+          link: '/web3/wallet'
         }
       ]
     },
